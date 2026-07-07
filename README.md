@@ -14,9 +14,9 @@ A modern, static digital business card app built with plain HTML, CSS, and JavaS
 
 ## Project Screenshot
 
-> Add a screenshot of the finished card here to show the UI in action.
+> Screenshot of the finished card here to show the UI in action.
 
-![Project Screenshot](./assets/project-screenshot.png)
+<img width="1919" height="1074" alt="image" src="https://github.com/user-attachments/assets/4acd06f4-569b-47b2-808e-f243d697ba3a" />
 
 ## How to Run
 
