@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Business Card Generator</title>
+  <meta name="description" content="Create a modern digital business card with glassmorphism templates and export it as an image or PDF." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="grid"></span>
+  </div>
+
+  <main class="app-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Digital Business Card Generator</p>
+        <h1>Design a card that looks sharp everywhere.</h1>
+        <p class="hero-copy">
+          Enter your details, switch between glassmorphism templates, and export a polished card as an image or PDF.
+        </p>
+      </div>
+      <div class="hero-badge">
+        <span>Live Preview</span>
+        <strong>Instant updates</strong>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <form class="panel form-panel" autocomplete="off">
+        <div class="panel-header">
+          <h2>Your Details</h2>
+          <p>Fill in the essentials and personalize the card.</p>
+        </div>
+
+        <label class="field">
+          <span>Name</span>
+          <input id="name" type="text" value="Alex Morgan" placeholder="Your full name" />
+        </label>
+
+        <label class="field">
+          <span>Role</span>
+          <input id="role" type="text" value="Product Designer" placeholder="Your role or title" />
+        </label>
+
+        <label class="field">
+          <span>Tagline</span>
+          <input id="tagline" type="text" value="Turning ideas into elegant digital experiences." placeholder="Short intro line" />
+        </label>
+
+        <label class="field">
+          <span>Profile Image</span>
+          <div class="file-row">
+            <input id="image" type="file" accept="image/*" />
+          </div>
+        </label>
+
+        <div class="social-grid">
+          <label class="field">
+            <span>Email</span>
+            <input id="email" type="email" value="alex@studio.com" placeholder="you@example.com" />
+          </label>
+          <label class="field">
+            <span>Phone</span>
+            <input id="phone" type="tel" value="+1 (555) 234-8899" placeholder="Your phone number" />
+          </label>
+          <label class="field">
+            <span>Website</span>
+            <input id="website" type="url" value="studio.com" placeholder="Your site" />
+          </label>
+          <label class="field">
+            <span>LinkedIn</span>
+            <input id="linkedin" type="url" value="linkedin.com/in/alexmorgan" placeholder="Profile URL" />
+          </label>
+          <label class="field">
+            <span>Instagram</span>
+            <input id="instagram" type="url" value="instagram.com/alexstudio" placeholder="Profile URL" />
+          </label>
+          <label class="field">
+            <span>X / Twitter</span>
+            <input id="twitter" type="url" value="x.com/alexstudio" placeholder="Profile URL" />
+          </label>
+        </div>
+
+        <div class="template-picker">
+          <span>Template</span>
+          <div class="template-options" role="tablist" aria-label="Card templates">
+            <button type="button" class="template-btn active" data-template="aurora">Aurora</button>
+            <button type="button" class="template-btn" data-template="midnight">Midnight</button>
+            <button type="button" class="template-btn" data-template="sunset">Sunset</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="downloadImage" class="primary-btn">Download Image</button>
+          <button type="button" id="downloadPdf" class="secondary-btn">Download PDF</button>
+        </div>
+      </form>
+
+      <aside class="panel preview-panel">
+        <div class="panel-header">
+          <h2>Preview</h2>
+          <p>Responsive card optimized for sharing and downloading.</p>
+        </div>
+
+        <div class="preview-stage">
+          <div id="card" class="business-card aurora">
+            <div class="card-sheen"></div>
+            <div class="card-top">
+              <div class="avatar-wrap">
+                <img id="previewImage" alt="Profile preview" />
+                <div class="avatar-fallback" id="avatarFallback">AM</div>
+              </div>
+              <div class="identity">
+                <p class="name" id="previewName">Alex Morgan</p>
+                <p class="role" id="previewRole">Product Designer</p>
+              </div>
+            </div>
+
+            <p class="tagline" id="previewTagline">Turning ideas into elegant digital experiences.</p>
+
+            <div class="contact-list">
+              <div class="contact-item"><span>Email</span><strong id="previewEmail">alex@studio.com</strong></div>
+              <div class="contact-item"><span>Phone</span><strong id="previewPhone">+1 (555) 234-8899</strong></div>
+              <div class="contact-item"><span>Website</span><strong id="previewWebsite">studio.com</strong></div>
+            </div>
+
+            <div class="social-row">
+              <a id="previewLinkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a id="previewInstagram" href="#" target="_blank" rel="noreferrer">Instagram</a>
+              <a id="previewTwitter" href="#" target="_blank" rel="noreferrer">X</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
